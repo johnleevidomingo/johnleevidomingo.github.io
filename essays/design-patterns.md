@@ -11,7 +11,7 @@ labels:
   - TypeScript
 ---
 
-<img width="600px" class="img-fluid rounded mx-auto d-block" src="../img/design-patterns/adapter-diagram.png" alt="Diagram showing PDF and CSV transcripts passing through adapters into one shared transcript format">
+<img width="600px" class="img-fluid rounded mx-auto d-block" src="../img/adapter-diagram.png" alt="Diagram showing PDF and CSV transcripts passing through adapters into one shared transcript format">
 
 ## Every Detective Knows the M.O.
 
