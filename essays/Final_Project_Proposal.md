@@ -36,7 +36,7 @@ Users may also manually enter courses they have already taken to filter out clas
 ## Proof of concept:
 
 <div class="text-center mb-4">
-  <img width="300px" class="rounded float-start pe-4" src="../img/projectproposal.jpg">
+  <img width="300px" class="rounded" src="../img/projectproposal.jpg">
   <p><small>Extracting data from University of Hawaii at Manoa Course Catalog</small></p>
 </div>
 
