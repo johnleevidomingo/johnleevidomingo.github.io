@@ -47,8 +47,16 @@ Our team built **Class Detective**, a web app that tells UH Mānoa students whic
 
 - **Course data.** Claude found that UH's old class availability endpoint returned 502 errors and switched us to the Banner "Browse Classes" system for Spring 2027 data.
 - **My issues.** The Browse Courses search page (#5) and the course detail page (#6), built on Jenna's course API and matched to Charles's styling.
+
+<img class="img-fluid rounded border mb-2" src="../img/class-detective-transcript-parser.png" alt="Class Detective upload page showing a PDF transcript converted into a list of courses">
+<p class="text-muted small mb-4">The PDF-to-JSON transcript parser: a STAR transcript PDF turned into course records for review.</p>
 - **Transcript parser.** A PDF-to-JSON converter using pdfjs-dist, tested against two fictional sample transcripts Claude generated.
+
 - **Friends feature.** Database tables and API routes so students can share plans and find classes they can take together.
+
+<img class="img-fluid rounded border mb-2" src="../img/class-detective-friends.png" alt="Class Detective friend page showing classes two students can take together">
+<p class="text-muted small mb-4">The friends feature: students share a semester plan and see which classes they can take together.</p>
+
 - **Fixes.** Before our presentation, a session-expiry race condition that caused 500 errors, and a high-severity pdfjs-dist vulnerability.
 
 **Benefit:** I contributed far more features than I could have alone. **Cost:** I understand the shape of that code better than its details, and I am still not confident with git on my own.
