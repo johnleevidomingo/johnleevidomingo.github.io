@@ -129,6 +129,8 @@ AI-enhanced learning was faster and covered more ground; traditional learning st
 | Engagement | Frustrating when stuck | Engaging, but easy to go passive |
 | Breadth | Limited to what I could figure out | A full-stack app with CI and a hosted database |
 | Skill shown in WODs | Strong | Weak where I had only followed steps |
+{: .table .table-bordered .table-striped}
+
 
 The athletic software engineering model of ICS 314 is actually a good counterweight to AI. Experience WODs let me learn with any help I wanted, and timed in-class WODs tested whether any of it stuck. That structure showed me my own gaps more clearly than a grade on take-home work would have.
 
