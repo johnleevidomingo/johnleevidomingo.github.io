@@ -74,4 +74,4 @@ Plain CSS is the foundation, and a framework is the toolkit you build on top of 
 
 ---
 
-*AI use statement: I wrote the essay and let claude polish it up for me.*
+*AI use statement: I wrote the essay and let Claude polish it up for me.*

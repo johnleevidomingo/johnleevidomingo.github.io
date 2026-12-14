@@ -74,4 +74,4 @@ The biggest thing I learned is that we were already using design patterns before
 
 ---
 
-*AI use statement: I used Claudeto find the design patterns in my team's code and to give me ideas on how to tackle this essay.*
+*AI use statement: I used Claude to find the design patterns in my team's code and to give me ideas on how to tackle this essay.*
