@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "John Leevi Domingo",
-    "label": "Student",
+    "label": "Information Computer Science Student and CAD Drafter / Point Cloud Processor",
     "picture": "https://github.com/johnleevidomingo.png",
     "phone": "808-498-6372",
     "email": "domingojohnleevi@gmail.com",
     "website": "https://johnleevidomingo.github.io",
-    "summary": "I am studying for a B.A. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Fall, 2027.",
+    "summary": "I am studying for a B.A. in Information Computer Science in the Department of Information and Computer Sciences at the University of Hawaiʻi at Mānoa, expected Spring 2027. I am interested in cybersecurity and software engineering, and I currently process LiDAR point cloud data into survey drawings.",
     "profiles": [
       {
         "network": "github",
@@ -58,12 +58,16 @@
         "AutoCAD Civil 3D",
         "RiSCAN Pro"
       ]
+    },
+    {
+        "name": "Web Development",
+        "keywords": ["React", "Next.js", "Tailwind CSS", "Bootstrap", "Prisma", "PostgreSQL", "Playwright", "ESLint", "GitHub Actions", "Vercel"]
     }
   ],
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Information Computer Science (expected Spring, 2027)",
+      "area": "Information Computer Science (expected Spring 2027)",
       "studyType": "B.A.",
       "startDate": "2023-09-01",
       "endDate": "Present"
@@ -72,7 +76,7 @@
   "work": [
     {
       "company": "ControlPoint Surveying",
-      "position": "CAD Drafter",
+      "position": "CAD Drafter / Point Cloud Processor",
       "website": "https://www.cpshawaii.net",
       "startDate": "2026-05-30",
       "endDate": "Present",
