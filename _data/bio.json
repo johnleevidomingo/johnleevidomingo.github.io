@@ -1,12 +1,13 @@
 {
   "basics": {
     "name": "John Leevi Domingo",
-    "label": "Information Computer Science Student and CAD Drafter / Point Cloud Processor",
+    "label": "Information and Computer Sciences Student and Point Cloud Processor / CAD Drafter",
     "picture": "https://github.com/johnleevidomingo.png",
     "phone": "808-498-6372",
     "email": "domingojohnleevi@gmail.com",
+    "location": { "city": "Honolulu", "region": "HI" },
     "website": "https://johnleevidomingo.github.io",
-    "summary": "I am studying for a B.A. in Information Computer Science in the Department of Information and Computer Sciences at the University of Hawaiʻi at Mānoa, expected Spring 2027. I am interested in cybersecurity and software engineering, and I currently process LiDAR point cloud data into survey drawings.",
+    "summary": "I am working toward a B.A. in Information and Computer Sciences at the University of Hawaiʻi at Mānoa, expected Spring 2027. I am interested in cybersecurity and software engineering, and I currently process LiDAR point cloud data into survey drawings.",
     "profiles": [
       {
         "network": "github",
@@ -67,7 +68,7 @@
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Information Computer Science (expected Spring 2027)",
+      "area": "Information and Computer Sciences (expected Spring 2027)",
       "studyType": "B.A.",
       "startDate": "2023-09-01",
       "endDate": "Present"
