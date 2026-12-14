@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "What Lays On The Horizon For Me"
+title: "What Lies On The Horizon For Me"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-17
 published: true
