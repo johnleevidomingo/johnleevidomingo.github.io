@@ -24,8 +24,8 @@ The results show it. The question was downvoted to -1, it was closed as a duplic
 
 ## What Is a Smart Question?
 
-<img width="500px" class="rounded ms-auto d-block" src="../img/stackOverFlowSmartQuestion.png" alt="Screenshot of the Stack OVerflow question" style="width: 500px; max-width: 100%; display: block; margin: 0 auto;" class="rounded">
-<p class="text-center"><small>A very simple and straight forward question</small></p>
+<img width="500px" class="rounded ms-auto d-block" src="../img/stackOverFlowSmartQuestion.png" alt="Screenshot of the Stack Overflow question" style="width: 500px; max-width: 100%; display: block; margin: 0 auto;" class="rounded">
+<p class="text-center"><small>A very simple and straightforward question</small></p>
 
 As the screenshot above shows, this question has many upvotes. It is direct, straightforward and simple. You could argue that it sits on the borderline of a stupid question, but the topic is a technical term that anyone could be thrown off by, so it is open to interpretation.
 

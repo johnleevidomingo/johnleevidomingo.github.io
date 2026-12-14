@@ -116,13 +116,13 @@ I also use it on my personal project, a sandbox MMO in the Godot engine, to expl
 
 ## V. Challenges and Opportunities
 
-**Challenges**
+### Challenges
 
 - **Outdated or wrong instructions.** Course pages go stale, and AI makes its own mistakes. Claude was right about the Prisma 7 versus 8 mismatch, yet some of its first drafts guessed at file names or layout details from a cut-off screenshot. I had to learn to check.
 - **Team coordination.** AI-generated code can quietly change a teammate's work. When Claude switched our course data source, I had to tell Jenna, because her API route depended on it. AI made it easy to produce a lot of code quickly and harder to keep the team in sync.
 - **Over-reliance.** The biggest challenge was me. When I was tired or behind, "just write it" was always one prompt away.
 
-**Opportunities**
+### Opportunities
 
 - AI can make practice harder, not just easier, as the timed drill trainer did.
 - It can review code, catching bugs like the #79 term-code error before they reach `main`.
